@@ -10,3 +10,7 @@ Bu proje, C++ ve Win32 API kullanılarak geliştirilmiş klasik bir Yılan (Snak
 ## 🛠️ Teknolojiler
 - C++
 - Win32 API / GDI
+
+Contributors
+- Mehmet Armağan
+- İbrahim Eren Özdemir
